@@ -11,8 +11,8 @@
 
   <ItemGroup>
     <PackageReference Include="ClickHouse.Client" Version="7.14.0" />
-    <PackageReference Include="EFCore.BulkExtensions.PostgreSql" Version="10.0.1" />
-    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
+    <PackageReference Include="EFCore.BulkExtensions.PostgreSql" Version="11.0.0" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
